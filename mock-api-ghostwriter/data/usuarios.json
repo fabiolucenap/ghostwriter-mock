@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "nome": "Ana Silva",
+    "numero_telefone": "+5511987654321",
+    "url_foto_perfil": "http://example.com/fotos/ana.jpg",
+    "data_criacao": "2025-09-28T20:00:00Z"
+  },
+  {
+    "id": 2,
+    "nome": "Carlos Souza",
+    "numero_telefone": "+5521912345678",
+    "url_foto_perfil": null,
+    "data_criacao": "2025-09-28T20:01:00Z"
+  }
+]
